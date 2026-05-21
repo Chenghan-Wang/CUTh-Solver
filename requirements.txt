@@ -1,0 +1,5 @@
+# Python >= 3.11
+# PyTorch with CUDA support: https://pytorch.org/get-started/locally/
+torch>=2.9.0
+numpy>=2.4.0
+scipy>=1.16.3

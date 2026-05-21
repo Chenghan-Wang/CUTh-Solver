@@ -38,28 +38,17 @@ where $C$ and $\Delta t$ are a diagonal matrix and temporal step length within I
 ## File Structure
 
 ```
-open_source_version/
-├── quad_diag.py         # QuadDiag_sparse_matrix class: SpMV kernels, Lanczos, spectrum estimation
-├── pcg.py               # Chebyshev preconditioner and PCG solvers
-├── ss_solver.py         # Entry point: steady-state solver
-└── tran_solver.py       # Entry point: transient solver (implicit Euler time-stepping)
-```
-
----
-
-## Requirements
-
-```
-Python  >= 3.8
-PyTorch >= 2.0   (with CUDA support)
-NumPy
-SciPy
-```
-
-Install dependencies:
-
-```bash
-pip install torch numpy scipy
+CUTh-Solver/
+├── CUTh-Solver/
+│   ├── quad_diag.py         # QuadDiag_sparse_matrix class: SpMV kernels, Lanczos, spectrum estimation
+│   ├── pcg.py               # Chebyshev preconditioner and PCG solvers
+│   ├── ss_solver.py         # Entry point: steady-state solver
+│   └── tran_solver.py       # Entry point: transient solver (implicit Euler time-stepping)
+├── benchmarks/
+│   └── benchmarks.md        # Benchmark matrix info and Zenodo download link
+├── LICENSE
+├── README.md
+└── requirements.txt
 ```
 
 ## Input File Format
