@@ -20,7 +20,7 @@ where $A$, $T$, and $b$ are the coefficient matirx, temperature solution vector,
 
 ### Solving Transient Thermal Simulation (Multiple RHS Solving):
 
-$$(A + C/\Delta t) \cdot T_{n+1} = b + (C/\Delta t) \cdot T_n$$
+$$\mathbf{(A + C/\Delta t) \cdot T_{n+1} = b + (C/\Delta t) \cdot T_n}$$
 
 where $C$ and $\Delta t$ are a diagonal matrix and temporal step length within Implicit Euler method, respectively. $T_n$ and $T_{n+1}$ are temperature solution vectors of the current and next moment.
 
