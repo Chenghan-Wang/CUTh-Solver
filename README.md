@@ -62,16 +62,6 @@ Install dependencies:
 pip install torch numpy scipy
 ```
 
----
-
-## Benchmark Matrices
-
-The benchmark matrices used in our experiments are publicly available on Zenodo:
-
-> 📦 **Download:** [https://doi.org/10.5281/zenodo.20267740](https://doi.org/10.5281/zenodo.20267740)
-
----
-
 ## Input File Format
 
 > ⚠️ **Development Notice:** The file-based I/O (reading matrices and vectors from plain-text files on disk) is provided **for development and testing purposes only**. For production use, we strongly recommend bypassing disk I/O entirely and passing matrix data directly in memory. For example, it is recommended to construct the diagonal arrays as NumPy arrays or PyTorch tensors within your simulation pipeline and call `diagonals_populating()` directly. Reading and writing large matrices to disk is a significant performance bottleneck and should be avoided in real workloads.
