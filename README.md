@@ -14,7 +14,7 @@ CUTh-Solver is a **GPU-accelerated Preconditioned Conjugate Gradient (PCG)** spa
 
 ### Solving Steady-State Thermal Simulation (One RHS Solving):
 
-$$A \cdot T = b$$
+$$\mathbf{A \cdot T = b}$$
 
 where $A$, $T$, and $b$ are the coefficient matirx, temperature solution vector, and right-hand side (RHS) vector, respectively.
 
