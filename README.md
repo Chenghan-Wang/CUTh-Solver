@@ -15,6 +15,7 @@ CUTh-Solver is a **GPU-accelerated Preconditioned Conjugate Gradient (PCG)** spa
 ## arXiv Preprint
 
  The corresponding arXiv paper presents the detailed optimization techniques of CUTh-Solver. The link to this arXiv preprint is as follows:
+ 
  [*CUTh-Solver: GPU-Accelerated Sparse Matrix Solver for High-Resolution Thermal Simulation of 3D ICs*](https://arxiv.org/abs/2606.17850), arXiv:2606.17850, 16 June, 2026.
 
 ### Solving Steady-State Thermal Simulation (One RHS Solving):
