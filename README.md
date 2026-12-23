@@ -14,9 +14,11 @@ CUTh-Solver is a **GPU-accelerated Preconditioned Conjugate Gradient (PCG)** spa
 
 ## Journal Publication: IEEE TCAD
 
- CUTh-Solver has been published by IEEE TCAD journal, including all the detailed optimization techniques. The link is as follows:
+ CUTh-Solver has been published by IEEE TCAD journal, including all the detailed optimization techniques.
  
- [*CUTh-Solver: GPU-Accelerated Sparse Matrix Solver for High-Resolution Thermal Simulation of 3D ICs*](https://ieeexplore.ieee.org/document/11856906), 2026.
+ The link is as follows:
+ 
+ [*CUTh-Solver: GPU-Accelerated Sparse Matrix Solver for High-Resolution Thermal Simulation of 3D ICs*](https://ieeexplore.ieee.org/document/11856906), Dec. 2026.
 
 ### Solving Steady-State Thermal Simulation (One RHS Solving):
 
