@@ -6,7 +6,7 @@
 
 - Email: chenghanwang@link.cuhk.edu.hk
 
-- Institution: The JC STEM Lab of Intelligent Design Automation (IDEA Lab), the Chinese University of Hong Kong (CUHK).
+- Affiliation: The JC STEM Lab of Intelligent Design Automation (IDEA Lab), the Chinese University of Hong Kong (CUHK).
 
 ## Overview
 
