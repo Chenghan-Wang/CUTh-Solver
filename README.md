@@ -12,11 +12,11 @@
 
 CUTh-Solver is a **GPU-accelerated Preconditioned Conjugate Gradient (PCG)** sparse linear solver designed for **symmetric positive definite (SPD) band matrices with 7 diagonals** arising from large-scale steady-state and transient thermal simulation of 3D ICs discretized by the **standard 7-point finite difference/volume stencil**. 
 
-## arXiv Preprint
+## Publication: IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
 
- The arXiv preprint includes the detailed optimization techniques of CUTh-Solver. The link is as follows:
+ The journal paper includes the detailed optimization techniques of CUTh-Solver. The link is as follows:
  
- [*CUTh-Solver: GPU-Accelerated Sparse Matrix Solver for High-Resolution Thermal Simulation of 3D ICs*](https://arxiv.org/abs/2606.17850), arXiv:2606.17850, 16 June, 2026.
+ [*CUTh-Solver: GPU-Accelerated Sparse Matrix Solver for High-Resolution Thermal Simulation of 3D ICs*](https://ieeexplore.ieee.org/document/11856906), 2026.
 
 ### Solving Steady-State Thermal Simulation (One RHS Solving):
 
